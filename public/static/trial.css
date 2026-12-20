@@ -1,0 +1,14 @@
+body{background:#f7f7fd;color:#211d3a}
+.trial{margin:auto;width:min(94%,545px);padding:clamp(18px,4vh,50px) 0;display:grid;gap:22px;justify-items:center}
+.trial article{background:#fff;border:1px solid #e9e7fa;box-shadow:0 14px 40px #3024730a;border-radius:24px;padding:clamp(20px,6vw,40px);width:100%}
+.trial h1{font-size:clamp(27px,6vw,36px);line-height:1.09;letter-spacing:-.04em;margin:16px 0}
+.badge-test{font-size:13px;font-weight:650;color:#5834bc}
+.trial p{line-height:1.55;color:#514d69}
+.trial label{margin:20px 0 8px;display:block;font-weight:650}
+.trial select,.trial button,.trial .show-cta{display:flex;width:100%;justify-content:center;align-items:center;gap:10px;min-height:47px;padding:10px;border-radius:12px;font-size:16px;font-weight:600}
+.trial select,.trial button{border:1px solid #d1cbe5;color:#47327a;background:#fff;cursor:pointer}
+.trial .show-cta{background:#6041d8;color:#fff;margin:10px 0 20px}
+.trial button:hover,.trial select:hover{background:#f4f1ff}
+.trial blockquote{margin:14px 0;padding:14px;background:#f6f4ff;border-radius:12px;line-height:1.55}
+.trial .care,#result{font-size:13px;line-height:1.6;margin:8px 0 0}
+.trial>a:last-child{color:#5235bb;text-decoration:underline}

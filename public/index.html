@@ -14,6 +14,10 @@
 <meta property="og:url" content="https://lumasistema.com/">
 <meta property="og:image" content="https://lumasistema.com/static/assets/salao.webp">
 <meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'">
+<link rel="manifest" href="/manifest.json">
+<link rel="apple-touch-icon" href="/static/icons/luma-180.png">
+<script src="/static/install.js" defer></script>
 <link rel="icon" href="/static/assets/luma.svg">
 <link rel="preload" href="/static/assets/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/static/app.css">
@@ -27,7 +31,7 @@
       <a href="#recursos">Como funciona</a><a href="#planos">Planos</a><a href="#duvidas">Dúvidas</a>
     </div>
     <div class="show-session">
-<a class="show-cta" href="https://www.instagram.com/luma.organiza/" rel="noopener noreferrer" target="_blank">Falar com a Luma <svg class="icon" width="16" height="16" aria-hidden="true"><use href="/static/assets/icons.svg#arrow-up-right"/></svg></a>
+<a class="show-cta" href="/cadastro/">Solicitar teste grátis <svg class="icon" width="16" height="16" aria-hidden="true"><use href="/static/assets/icons.svg#arrow-up-right"/></svg></a>
 </div>
   </header>
   <main>
@@ -37,7 +41,7 @@
         <h1>Você cuida.<br>A Luma <em>organiza.</em></h1>
         <p>Agenda, clientes e pagamentos em um só lugar. Tenha mais tempo para quem senta na cadeira do seu salão, barbearia ou estúdio.</p>
         <div class="show-links">
-          <a class="show-cta" href="https://www.instagram.com/luma.organiza/" rel="noopener noreferrer" target="_blank">Pedir demonstração <svg class="icon" width="19" height="19" aria-hidden="true"><use href="/static/assets/icons.svg#arrow-right"/></svg></a>
+          <a class="show-cta" href="/cadastro/">Solicitar teste grátis <svg class="icon" width="19" height="19" aria-hidden="true"><use href="/static/assets/icons.svg#arrow-right"/></svg></a>
           <a href="#planos">Ver planos <svg class="icon" width="16" height="16" aria-hidden="true"><use href="/static/assets/icons.svg#chevron-down"/></svg></a>
         </div>
         <span class="show-footnote"><svg class="icon" width="16" height="16" aria-hidden="true"><use href="/static/assets/icons.svg#circle-check"/></svg> Teste de 20 dias, sem cartão</span>
@@ -77,7 +81,7 @@
           <p>Para organizar seus próprios atendimentos.</p>
           <div class="show-price">Sob consulta</div>
           <ul><li><svg class="icon" width="17" height="17" aria-hidden="true"><use href="/static/assets/icons.svg#check"/></svg>Agenda e fichas de clientes</li><li><svg class="icon" width="17" height="17" aria-hidden="true"><use href="/static/assets/icons.svg#check"/></svg>Pagamentos e comissões</li><li><svg class="icon" width="17" height="17" aria-hidden="true"><use href="/static/assets/icons.svg#check"/></svg>Lembretes por e-mail e avisos no app</li></ul>
-          <a class="show-cta" href="https://www.instagram.com/luma.organiza/" target="_blank" rel="noopener noreferrer" aria-label="Consultar o plano Essencial pelo Instagram">Consultar Essencial <svg class="icon" width="17" height="17" aria-hidden="true"><use href="/static/assets/icons.svg#arrow-up-right"/></svg></a>
+          <a class="show-cta" href="/cadastro/?plano=Essencial">Testar Essencial <svg class="icon" width="17" height="17" aria-hidden="true"><use href="/static/assets/icons.svg#arrow-up-right"/></svg></a>
         </article>
 
         <article>
@@ -85,7 +89,7 @@
           <p>Para quem cuida de uma equipe e do estoque.</p>
           <div class="show-price">Sob consulta</div>
           <ul><li><svg class="icon" width="17" height="17" aria-hidden="true"><use href="/static/assets/icons.svg#check"/></svg>Tudo do Essencial</li><li><svg class="icon" width="17" height="17" aria-hidden="true"><use href="/static/assets/icons.svg#check"/></svg>Controle de estoque e avaliações</li><li><svg class="icon" width="17" height="17" aria-hidden="true"><use href="/static/assets/icons.svg#check"/></svg>Fidelidade com pontos e recompensas</li></ul>
-          <a class="show-cta" href="https://www.instagram.com/luma.organiza/" target="_blank" rel="noopener noreferrer" aria-label="Consultar o plano Profissional pelo Instagram">Consultar Profissional <svg class="icon" width="17" height="17" aria-hidden="true"><use href="/static/assets/icons.svg#arrow-up-right"/></svg></a>
+          <a class="show-cta" href="/cadastro/?plano=Profissional">Testar Profissional <svg class="icon" width="17" height="17" aria-hidden="true"><use href="/static/assets/icons.svg#arrow-up-right"/></svg></a>
         </article>
 
         <article>
@@ -93,7 +97,7 @@
           <p>Para conversar com a clientela por mais canais.</p>
           <div class="show-price">Sob consulta</div>
           <ul><li><svg class="icon" width="17" height="17" aria-hidden="true"><use href="/static/assets/icons.svg#check"/></svg>Tudo do Profissional</li><li><svg class="icon" width="17" height="17" aria-hidden="true"><use href="/static/assets/icons.svg#check"/></svg>WhatsApp Business mediante habilitação</li><li><svg class="icon" width="17" height="17" aria-hidden="true"><use href="/static/assets/icons.svg#check"/></svg>Confirmações, lembretes e promoções pela Meta</li></ul>
-          <a class="show-cta" href="https://www.instagram.com/luma.organiza/" target="_blank" rel="noopener noreferrer" aria-label="Consultar o plano Premium pelo Instagram">Consultar Premium <svg class="icon" width="17" height="17" aria-hidden="true"><use href="/static/assets/icons.svg#arrow-up-right"/></svg></a>
+          <a class="show-cta" href="/cadastro/?plano=Premium">Testar Premium <svg class="icon" width="17" height="17" aria-hidden="true"><use href="/static/assets/icons.svg#arrow-up-right"/></svg></a>
         </article>
 
       </div>
